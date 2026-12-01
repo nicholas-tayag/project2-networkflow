@@ -1,0 +1,12 @@
+Max flow: 2 scheduled, [('bracket', 'MK4-late'), ('wide-panel', 'XL-early')]
+FCFS: 1 scheduled, [('bracket', 'XL-early')]
+sparse  32x32   p=   58  jobs:   5 vs   5  max flow:    0.27 ms  FCFS:   0.12 ms
+sparse  64x64   p=  370  jobs:  15 vs  14  max flow:    1.35 ms  FCFS:   0.42 ms
+sparse 128x128  p= 1574  jobs:  30 vs  30  max flow:    5.70 ms  FCFS:   1.42 ms
+sparse 256x256  p= 6082  jobs:  58 vs  58  max flow:   28.89 ms  FCFS:   5.61 ms
+sparse 256x64   p= 1503  jobs:  23 vs  23  max flow:    5.77 ms  FCFS:   1.35 ms
+dense   32x32   p=  688  jobs:  26 vs  25  max flow:    1.38 ms  FCFS:   0.06 ms
+dense   64x64   p= 2848  jobs:  54 vs  53  max flow:    8.25 ms  FCFS:   0.22 ms
+dense  128x128  p=11392  jobs: 108 vs 107  max flow:   49.02 ms  FCFS:   0.57 ms
+dense  256x256  p=45184  jobs: 214 vs 213  max flow:  345.90 ms  FCFS:   2.26 ms
+dense  256x64   p=11296  jobs:  64 vs  64  max flow:   44.55 ms  FCFS:   0.51 ms

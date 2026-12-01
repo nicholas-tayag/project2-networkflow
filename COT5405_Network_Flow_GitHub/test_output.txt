@@ -1,0 +1,11 @@
+test_all_512_three_by_three_graphs (test_scheduler.SchedulerTests) ... ok
+test_bad_slots_rejected (test_scheduler.SchedulerTests) ... ok
+test_compatibility_boundaries (test_scheduler.SchedulerTests) ... ok
+test_empty_and_ineligible (test_scheduler.SchedulerTests) ... ok
+test_reroutes_bracket_off_xl (test_scheduler.SchedulerTests) ... ok
+test_seeded_small_schedules (test_scheduler.SchedulerTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.010s
+
+OK

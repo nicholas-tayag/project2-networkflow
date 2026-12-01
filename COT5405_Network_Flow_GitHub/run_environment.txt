@@ -1,0 +1,4 @@
+Darwin arm64
+Python 3.9.6
+Plotting Python: 3.12.14
+Matplotlib: 3.11.2
